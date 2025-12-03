@@ -1,0 +1,43 @@
+{
+    "results": [
+        {
+            "name": "Crea Steam CD Key",
+            "qty": 1,
+            "textQty": 1,
+            "price": 6.04,
+            "cheapestOfferId": [
+                "5fbe277e85f75100019dd74c"
+            ],
+            "regionId": 3,
+            "kinguinId": 15366,
+            "productId": "5c9b63be2539a4e8f1762793",
+            "offers": [
+                {
+                    "name": "Crea Steam CD Key",
+                    "offerId": "5fbe277e85f75100019dd74c",
+                    "price": 6.04,
+                    "qty": 2,
+                    "textQty": 2,
+                    "availableQty": 2,
+                    "availableTextQty": 2,
+                    "merchantName": "Games & Chill"
+                },
+                {
+                    "name": "Crea Steam CD Key",
+                    "offerId": "630e1e4d50184900019b9e3c",
+                    "price": 6.08,
+                    "qty": 1,
+                    "textQty": 1,
+                    "availableQty": 1,
+                    "availableTextQty": 1,
+                    "merchantName": "Key_Imperium"
+                }
+            ],
+            "offersCount": 2,
+            "totalQty": 3,
+            "merchantName": [
+                "Key_Imperium"
+            ]
+        }
+    ]
+}

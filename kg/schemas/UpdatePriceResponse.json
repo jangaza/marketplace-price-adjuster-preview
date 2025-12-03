@@ -1,0 +1,22 @@
+{
+    "id": "6725e508519a4d0001a204f1 - not matched to GameResponse.json",
+    "productId": "6620ff560e44464cb6a507eb - not matched to GameResponse.json",
+    "name": "Innsmouth 22 PC Steam CD Key",
+    "priceIWTR": {
+        "amount": 535,
+        "currency": "EUR"
+    },
+    "price": {
+        "amount": 604,
+        "currency": "EUR"
+    },
+    "commissionRule": {
+        "id": "43bc7bf4-dd03-4122-9dc7-330e057a71a4",
+        "ruleName": "New/Returning Merchants Trial - 0.10€ fixed fee",
+        "fixedAmount": 10,
+        "percentValue": 11
+    },
+    "popularityPosition": 3,
+    "popularity": 0.0,
+    "priceChangeCounter": 1
+}

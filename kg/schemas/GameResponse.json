@@ -1,0 +1,48 @@
+{
+    "_embedded": {
+        "offerList": [
+            {
+                "id": "node_id",
+                "productId": "5c9b5fd62539a4e8f172e0bf",
+                "name": "Crea Steam CD Key",
+                "sellerId": 8129918,
+                "status": "ACTIVE",
+                "block": null,
+                "priceIWTR": {
+                    "amount": 5.39,
+                    "currency": "EUR"
+                },
+                "price": {
+                    "amount": 6.08,
+                    "currency": "EUR"
+                },
+                "unitPrice": 6.08,
+                "commissionRule": {
+                    "id": "43bc7bf4-dd03-4122-9dc7-330e057a71a4",
+                    "ruleName": "New/Returning Merchants Trial - 0.10\u20ac fixed fee",
+                    "fixedAmount": 10,
+                    "percentValue": 11
+                },
+                "buyableStock": 1,
+                "popularityBid": {
+                    "amount": 0,
+                    "currency": "EUR"
+                },
+                "popularityPosition": 1,
+                "popularity": 0.0,
+                "buyButtonProbability": 0.0,
+                "buyButtonBidEnabled": true,
+                "hasBuyButtonDeal": false,
+                "salesBoosterActivationDate": null,
+                "salesBoosterRenewal": false,
+                "priceChangeCounter": 3
+            }
+        ]
+    },
+    "page": {
+        "size": 20,
+        "totalElements": 5642,
+        "totalPages": 283,
+        "number": 0
+    }
+}
